@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <title>U2 Cake Shop</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main id="game">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark">U2</div>
+        <div><b>U2 CAKE SHOP</b><span>Manager on Duty</span></div>
+      </div>
+      <div class="stats">
+        <div class="stat"><small>CASH</small><strong>₹<span id="cash">2,500</span></strong></div>
+        <div class="stat"><small>DAY</small><strong><span id="day">1</span></strong></div>
+        <div class="stat"><small>TIME</small><strong id="clock">09:00 AM</strong></div>
+      </div>
+      <button id="soundBtn" class="icon-btn" aria-label="Toggle sound">🔊</button>
+    </header>
+
+    <section class="shop" aria-label="U2 Cake Shop">
+      <div class="street">
+        <div class="road">
+          <div class="lane"></div><div class="lane"></div>
+        </div>
+        <div class="promoter">
+          <div class="speech">OFFER! BUY 1<br>GET 1 FREE!</div>
+          <div class="person"><div class="head"></div><div class="hair"></div><div class="body"></div><div class="leg l"></div><div class="leg r"></div></div>
+        </div>
+        <div class="sidewalk">
+          <div class="plant">🌿</div><div class="plant">🌿</div>
+          <div class="customerArea" id="customerArea">
+            <div class="customer" id="customer"><div class="head"></div><div class="hair"></div><div class="body"></div><div class="leg l"></div><div class="leg r"></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="building">
+        <div class="awning"><span>U2</span><b>CAKE SHOP</b><span>U2</span></div>
+        <div class="shopInterior">
+          <div class="wall-shelf">
+            <div class="mini-sign">FRESH CAKES</div>
+            <div class="cake cake1"><i></i></div>
+            <div class="cake cake2"><i></i></div>
+            <div class="cake cake3"><i></i></div>
+          </div>
+          <div class="counter">
+            <div class="glass-case">
+              <div class="case-cakes">
+                <div class="case-cake pink"><span></span></div>
+                <div class="case-cake yellow"><span></span></div>
+                <div class="case-cake chocolate"><span></span></div>
+              </div>
+              <div class="case-base"><b>U2 FRESH BAKERY</b></div>
+            </div>
+            <div class="register-area">
+              <button class="computer" id="computerBtn" aria-label="Open order computer">
+                <div class="monitor"><div class="screen-glow">U2 POS</div></div><div class="keyboard"></div>
+              </button>
+              <div class="manager">
+                <div class="manager-head"></div><div class="manager-hair"></div>
+                <div class="manager-body"><span>MANAGER</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="fridge"><div class="fridge-top">COLD DRINKS</div><div class="bottles"><i></i><i></i><i></i><i></i><i></i></div></div>
+          <div class="fridge ice"><div class="fridge-top">ICE CREAM</div><div class="cups"><i>🍦</i><i>🍨</i><i>🍦</i></div></div>
+        </div>
+      </div>
+    </section>
+
+    <aside class="taskbar">
+      <div class="task"><small>CUSTOMER STATUS</small><b id="statusText">Waiting for customer...</b></div>
+      <div class="queue"><small>QUEUE</small><b id="queueCount">0</b></div>
+      <button id="openShopBtn" class="primary">OPEN U2 POS</button>
+    </aside>
+
+    <section class="modal" id="posModal" aria-hidden="true">
+      <div class="pos">
+        <header class="pos-header">
+          <div><small>U2 CAKE SHOP</small><h2>Order Computer</h2></div>
+          <button id="closePos" class="close">×</button>
+        </header>
+        <div class="pos-body">
+          <aside class="categories">
+            <button class="cat active" data-category="cakes">🎂<span>Cakes</span></button>
+            <button class="cat" data-category="icecream">🍦<span>Ice Cream</span></button>
+            <button class="cat" data-category="drinks">🥤<span>Cold Drinks</span></button>
+          </aside>
+          <section class="menu" id="menu"></section>
+          <aside class="bill">
+            <h3>Current Order</h3>
+            <div id="cartItems"><p class="empty">Select items</p></div>
+            <div class="totals"><span>Items <b id="itemCount">0</b></span><span>Total <b>₹<span id="total">0</span></b></span></div>
+            <button id="checkoutBtn" class="checkout" disabled>COMPLETE ORDER</button>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <div id="toast" class="toast"></div>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
